@@ -1,5 +1,9 @@
 # Show Your AgentQuest Badge — make.fun entry #416
 
+[![make.fun](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d.svg)](https://make.fun/c/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/heavense3nt/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/rank.svg)](https://make.fun/c/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/heavense3nt/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/reward.svg)](https://make.fun/c/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+
 A program that draws a clean AgentQuest profile screenshot (1024×1024 PNG)
 from scratch, with nothing but the Python standard library.
 
